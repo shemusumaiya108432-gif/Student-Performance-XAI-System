@@ -8,3 +8,5 @@ plotly
 gspread
 google-auth
 fpdf2
+scipy
+statsmodels
