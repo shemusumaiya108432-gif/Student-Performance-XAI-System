@@ -3,8 +3,8 @@ pandas
 numpy
 scikit-learn
 xgboost
-plotly
 joblib
-openpyxl
+plotly
 gspread
 google-auth
+fpdf2
